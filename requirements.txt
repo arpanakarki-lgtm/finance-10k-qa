@@ -1,0 +1,6 @@
+streamlit
+google-genai
+rank-bm25
+faiss-cpu
+sentence-transformers
+numpy
